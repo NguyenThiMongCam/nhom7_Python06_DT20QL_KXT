@@ -15,6 +15,7 @@ Tổng hợp các file Python.
  - thiết lập trang uikit.py
  - thiết lập trang student_home.py
  - thiết lập trang dichvu.py
+ - thiết lập trang icon.py
 -Tổng số sinh viên
 -Tổng số phòng
 -Doanh thu hàng tháng 
@@ -27,6 +28,7 @@ Kiểm thử chương trình.
  - thiết lập trang xlsx.py
  - thiết lập trang nhanvien.py
  - thiết lập trang model.py
+ - thiết lập trang diemnoitru.py
 - Quản lí sinh viên
 - Thêm sữa xóa thông tin sinh viên 
 
@@ -37,6 +39,7 @@ Kiểm thử chương trình.
  - thiết lập trang hoadon.py
  - thiết lập trang hopdong.py
  - thiết lập trang icon.py
+ - thiết lập trang datepicker.py
 -Theo dõi công nợ 
 -Quản lý hợp đồng
 4. Thành viên 4:Võ Nguyễn Thanh Ngân -nhánh tngan
